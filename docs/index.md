@@ -56,6 +56,7 @@ The NYC *MeshCore* presence is operating on <u>US defaults</u>. Check the [confi
 ## New York
 
 ### Long Island Suffolk/Nassau/Queens
+- [Long Island Mesh](https://limesh.org)
 - [Meshtastic Discord](https://discord.com/invite/ktMAKGBnBs) under [_Social -> connect -> US NY - Long Island Suffolk/Nassau/Queens_](https://discord.com/channels/867578229534359593/1292647069256913031)
 
 ### Sullivan County and the Southern Catskills
